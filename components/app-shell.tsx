@@ -14,7 +14,7 @@ export function AppShell({ context, unread, children }: { context: AppContext; u
     <div className="app-shell">
       <a className="sr-only z-50 rounded-md bg-white px-3 py-2 text-sm font-semibold text-[#17291f] focus:not-sr-only focus:fixed focus:left-4 focus:top-4" href="#main-content">Skip to content</a>
       <aside className="sidebar">
-        <Link className="sidebar-brand" href="/dashboard"><span><Sprout size={19} /></span><div><strong>Shared Living</strong><small>Management System</small></div></Link>
+        <Link className="sidebar-brand" href="/dashboard"><span><Sprout size={19} /></span><div><strong>Shared Living</strong></div></Link>
         <Link className="house-switcher" href="/members">
           <strong>{context.house.name}</strong><small>{harmony.name} · {context.house.harmony_score}%</small><i><b style={{ width: `${context.house.harmony_score}%` }} /></i>
         </Link>
